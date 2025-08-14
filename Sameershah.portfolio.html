@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sameer Shah Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#e0f7fa,#e8f5e9);color:#333;user-select:none;overflow-x:hidden}
+header{background:linear-gradient(270deg,#4caf50,#81c784,#4caf50);background-size:600% 600%;animation:gradientMove 10s ease infinite;color:white;text-align:center;padding:70px 20px;position:relative}
+@keyframes gradientMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+header img{width:160px;height:160px;border-radius:50%;border:5px solid white;object-fit:cover;box-shadow:0 10px 25px rgba(0,0,0,.3);transition:transform .8s}
+header img:hover{transform:scale(1.05) rotate(8deg)}
+header h1{font-size:3em;margin-top:15px;font-weight:800}
+header h2{font-weight:400;color:#e0ffe0}
+nav{display:flex;justify-content:center;gap:20px;background:rgba(0,0,0,.8);padding:15px;position:sticky;top:0;z-index:999;backdrop-filter:blur(6px)}
+nav a{color:white;text-decoration:none;font-weight:600;padding:8px 16px;border-radius:6px;transition:.3s}
+nav a:hover{background:#4caf50}
+section{max-width:1100px;margin:50px auto;padding:30px;background:rgba(255,255,255,0.7);backdrop-filter:blur(8px);border-radius:15px;box-shadow:0 10px 25px rgba(0,0,0,.1);opacity:0;transform:translateY(30px);transition:all 1s ease}
+section.show{opacity:1;transform:translateY(0)}
+h2{color:#4caf50;text-align:center;margin-bottom:25px;font-size:2em}
+.skills,.projects,.contact,.social{display:flex;flex-wrap:wrap;gap:25px;justify-content:center}
+.skill,.project,.contact-card,.social a{flex:1 1 220px;padding:25px;background:rgba(232,245,233,0.8);border-radius:15px;text-align:center;transition:all .5s;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.skill:hover,.project:hover,.contact-card:hover,.social a:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 15px 30px rgba(0,0,0,0.2)}
+.skill .bar{height:10px;background:#4caf50;border-radius:5px;margin-top:10px;width:0;transition:width 1.5s}
+.project img{width:100%;border-radius:12px;margin-bottom:15px;transition:transform .5s;object-fit:cover}
+.project img:hover{transform:scale(1.05)}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border:1px solid #ddd;text-align:left}
+th{background:#4caf50;color:white}
+tr:nth-child(even){background:#f9f9f9}
+.social a{font-size:1.8em;padding:20px;color:#4caf50}
+footer{text-align:center;padding:20px;background:rgba(0,0,0,.85);color:white;margin-top:40px}
+@media(max-width:768px){.skills,.projects,.contact,.social{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<header>
+<img src="sameer.jpg" alt="Profile Picture">
+<h1>Sameer Shah</h1>
+<h2 id="typed-text"></h2>
+<p>Email: <a href="mailto:sameershah9598@gmail.com" style="color:white">sameershah9598@gmail.com</a></p>
+<p>Mobile: 9892581520</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<a href="#social">Social</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I'm Sameer, a curious builder who enjoys turning ideas into interactive interfaces. I focus on clean UI, meaningful micro-interactions, and performance.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML & CSS<div class="bar" data-width="90%"></div></div>
+<div class="skill">JavaScript<div class="bar" data-width="85%"></div></div>
+<div class="skill">Java Programming<div class="bar" data-width="80%"></div></div>
+<div class="skill">Web Design & UI/UX<div class="bar" data-width="75%"></div></div>
+<div class="skill">Problem Solving<div class="bar" data-width="95%"></div></div>
+<div class="skill">Basic Computer Knowledge<div class="bar" data-width="90%"></div></div>
+<div class="skill">Decision Making<div class="bar" data-width="85%"></div></div>
+<div class="skill">Communication<div class="bar" data-width="88%"></div></div>
+<div class="skill">Mathematical & Computational<div class="bar" data-width="80%"></div></div>
+<div class="skill">Observation<div class="bar" data-width="85%"></div></div>
+<div class="skill">Research Skills<div class="bar" data-width="80%"></div></div>
+<div class="skill">Logical Skills<div class="bar" data-width="85%"></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<table>
+<thead>
+<tr>
+<th>Course / Degree</th>
+<th>School / University</th>
+<th>Grade / Score</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Matriculation</td>
+<td>D.P.R Inter College, Kalyanpur, Kanpur</td>
+<td>447/600</td>
+<td>2019</td>
+</tr>
+<tr>
+<td>Intermediate</td>
+<td>City Model Inter College, M Block, Kakadev, Kanpur Nagar</td>
+<td>369/500</td>
+<td>2021</td>
+</tr>
+<tr>
+<td>Bachelor of Science</td>
+<td>Dayanand Anglo-Vedic College, Civil Lines, Kanpur Nagar</td>
+<td>6.54</td>
+<td>2024</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="projects">
+<div class="project"><img src="sameer.jpg" alt="Portfolio Website"><p>Portfolio Website</p></div>
+<div class="project"><img src="sameer.jpg" alt="Java Calculator"><p>Java Calculator</p></div>
+<div class="project"><img src="sameer.jpg" alt="Landing Page"><p>Responsive Landing Page</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="contact">
+<div class="contact-card"><p>Email</p><a href="mailto:sameershah9598@gmail.com">Send Email</a></div>
+<div class="contact-card"><p>Phone</p><a href="tel:9892581520">Call Now</a></div>
+</div>
+</section>
+
+<section id="social">
+<h2>Social Links</h2>
+<div class="social">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+</div>
+</section>
+
+<footer>&copy; 2025 Sameer Shah. All rights reserved.</footer>
+
+<script>
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.onkeydown = function(e){
+    if(e.keyCode==123) return false;
+    if(e.ctrlKey && e.shiftKey && (e.keyCode==73 || e.keyCode==67)) return false;
+    if(e.ctrlKey && (e.keyCode==85 || e.keyCode==83)) return false;
+};
+window.addEventListener('scroll', ()=>{
+document.querySelectorAll('section').forEach(sec=>{
+if(sec.getBoundingClientRect().top < window.innerHeight - 100) sec.classList.add('show');
+});
+});
+document.querySelectorAll('.bar').forEach(bar=>{
+window.addEventListener('scroll', ()=>{
+if(bar.getBoundingClientRect().top < window.innerHeight - 50) bar.style.width = bar.getAttribute('data-width');
+});
+});
+const typedText = document.getElementById('typed-text');
+const words = ["Web Developer","Java Programmer","UI/UX Enthusiast","Problem Solver"];
+let i=0,j=0,isDeleting=false;
+(function type(){
+let currentWord=words[i];
+if(isDeleting){typedText.textContent=currentWord.substring(0,j--);if(j<0){isDeleting=false;i=(i+1)%words.length;}}
+else{typedText.textContent=currentWord.substring(0,j++);if(j>currentWord.length){isDeleting=true;j=currentWord.length;}}
+setTimeout(type,isDeleting?50:150);
+})();
+</script>
+
+</body>
+</html>
